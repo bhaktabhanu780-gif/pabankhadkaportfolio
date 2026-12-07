@@ -1,24 +1,17 @@
-# Paban — Web Developer Portfolio
+# Paban — Front-End Developer Portfolio
 
-A responsive personal portfolio built with plain HTML, CSS, and JavaScript.
+A responsive personal portfolio made with HTML, CSS and vanilla JavaScript. It includes a custom portrait, sticky navigation, About, Skills, Projects and Contact sections.
 
-## Preview locally
-1. Download or clone this repository.
-2. Open the folder in VS Code.
-3. Open `index.html` in your browser (or use the Live Server extension).
+## Personalize before sharing
+- Replace `YOUR_EMAIL@example.com` in `index.html` with your contact email.
+- Update the project cards with links to projects you have actually completed.
+- Keep the skills and biography accurate to your current experience.
 
-## Before publishing
-- Replace `YOUR_EMAIL@example.com` in `index.html` with your own contact email.
-- Update the About section so it reflects your own experience.
-- Replace the project concept cards with links and screenshots of projects you have actually completed.
+## Preview
+Open `index.html` in a browser, or use VS Code Live Server.
 
-## Deploy with GitHub Pages
-1. Open the repository **Settings → Pages**.
-2. Under **Build and deployment**, choose **Deploy from a branch**.
-3. Select **main** and **/(root)**, then save.
-4. Wait for GitHub Pages to publish the site. The published URL will appear in the Pages settings.
+## GitHub Pages
+The site is deployed from the `main` branch and repository root. New commits to the branch are published automatically after GitHub Pages rebuilds the site.
 
-## Tech
-- HTML5
-- CSS3 (responsive layout)
-- Vanilla JavaScript
+## Built with
+HTML5 · CSS3 · JavaScript · GitHub Pages
