@@ -50,4 +50,23 @@
 
   const year = document.querySelector('#year');
   if (year) year.textContent = new Date().getFullYear();
+
+
+  // Contact form: prevent accidental empty submissions and give a clear submit state.
+  const contactForm = document.querySelector('.contact-form');
+  if (contactForm) {
+    contactForm.addEventListener('submit', (event) => {
+      if (!contactForm.reportValidity()) {
+        event.preventDefault();
+        return;
+      }
+      const submitButton = contactForm.querySelector('.contact-submit');
+      if (submitButton) {
+        submitButton.disabled = true;
+        submitButton.querySelector('span').textContent = 'Sending...';
+        submitButton.style.opacity = '0.75';
+      }
+    });
+  }
+
 })();
