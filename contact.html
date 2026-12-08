@@ -1,1 +1,89 @@
-<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#03132d"><meta name="description" content="Contact — Paban Khadka, aspiring front-end developer."><title>Contact | Paban Khadka</title><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet"><link rel="stylesheet" href="style.css"><script src="script.js" defer></script></head><body><header class="header"><a class="brand" href="index.html"><span class="brand-mark">P</span><span>Paban</span></a><button class="menu-toggle" aria-label="Open menu" aria-expanded="false">☰</button><nav class="nav" aria-label="Main navigation"><a class="" href="index.html"><b>⌂</b> Home</a><a class="" href="about.html"><b>♟</b> About</a><a class="" href="skills.html"><b>‹/›</b> Skills</a><a class="" href="projects.html"><b>▣</b> Projects</a><a class="active" href="contact.html"><b>➤</b> Contact</a></nav><a class="hire" href="contact.html">Hire Me <span>→</span></a></header><main class="page-main"><section class="page-section"><div class="section-title"><i></i><h2>Get <span>In Touch</span></h2><i></i></div><div class="contact-page-card"><div><h2>Let's connect</h2><p>Thanks for visiting my portfolio. You can find my coding work on GitHub or connect through LinkedIn.</p><div class="contact-links"><a href="https://github.com/bhaktabhanu780-gif" target="_blank" rel="noreferrer">◉ &nbsp; GitHub</a><a href="https://www.linkedin.com/" target="_blank" rel="noreferrer">in &nbsp; LinkedIn</a></div></div><div class="contact-script">Let’s Build<br>Something Great Together!<i></i></div></div></section></main><footer class="footer"><span>© <span id="year"></span> Paban Khadka. All rights reserved.</span><span>Dream <b>•</b> Code <b>•</b> Create</span><div><a href="https://github.com/bhaktabhanu780-gif">◉</a><a href="https://www.linkedin.com/">in</a><a href="https://www.youtube.com/">▶</a></div></footer></body></html>
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#03132d">
+  <meta name="description" content="Contact Paban Khadka, aspiring front-end developer.">
+  <title>Contact | Paban Khadka</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <header class="header">
+    <a class="brand" href="index.html"><span class="brand-mark">P</span><span>Paban</span></a>
+    <button class="menu-toggle" aria-label="Open menu" aria-expanded="false">☰</button>
+    <nav class="nav" aria-label="Main navigation">
+      <a href="index.html"><b>⌂</b> Home</a>
+      <a href="about.html"><b>♟</b> About</a>
+      <a href="skills.html"><b>&lt;/&gt;</b> Skills</a>
+      <a href="projects.html"><b>▣</b> Projects</a>
+      <a href="contact.html"><b>➤</b> Contact</a>
+    </nav>
+    <a class="hire" href="#contact-form">Let's Talk <span>→</span></a>
+  </header>
+
+  <main class="page-main contact-main">
+    <section class="page-section">
+      <div class="section-title"><i></i><h2>Get <span>In Touch</span></h2><i></i></div>
+      <p class="page-lead">Have a project idea, a question, or want to connect? Send me a message.</p>
+
+      <div class="contact-layout">
+        <section class="contact-form-card" id="contact-form">
+          <div class="contact-heading">
+            <span class="contact-kicker">CONTACT FORM</span>
+            <h2>Send a <span>Message</span></h2>
+            <p>Fill in the details below and I'll get back to you.</p>
+          </div>
+          <form class="contact-form" action="https://formsubmit.co/pabnakdk@gmail.com" method="POST">
+            <input type="hidden" name="_subject" value="New message from Paban's portfolio">
+            <input type="hidden" name="_template" value="table">
+            <input type="hidden" name="_captcha" value="true">
+            <input type="text" name="_honey" class="contact-honey" tabindex="-1" autocomplete="off">
+            <div class="form-row">
+              <label>Your Name<input type="text" name="name" placeholder="Enter your name" autocomplete="name" required minlength="2"></label>
+              <label>Your Email<input type="email" name="email" placeholder="you@example.com" autocomplete="email" required></label>
+            </div>
+            <label>Subject<input type="text" name="subject" placeholder="What is this about?" required></label>
+            <label>Your Message<textarea name="message" rows="6" placeholder="Write your message here..." required minlength="10"></textarea></label>
+            <button class="contact-submit" type="submit"><span>Send Message</span><b>➤</b></button>
+            <p class="form-note">Your message will be sent securely through the contact form service. The inbox owner must activate the form the first time.</p>
+          </form>
+        </section>
+
+        <aside class="contact-side">
+          <div class="contact-info-card">
+            <span class="info-icon">✉</span>
+            <div><h3>Email</h3><p>For project enquiries and questions</p><a href="mailto:pabnakdk@gmail.com">Send an email ↗</a></div>
+          </div>
+          <div class="contact-info-card">
+            <span class="info-icon">⌖</span>
+            <div><h3>Location</h3><p>Butwal, Lumbini Province, Nepal</p><a href="https://www.google.com/maps/search/?api=1&query=Butwal%2C+Nepal" target="_blank" rel="noopener noreferrer">View area on map ↗</a></div>
+          </div>
+          <div class="contact-social-card">
+            <h3>Let's connect online</h3>
+            <p>Follow my learning journey and explore my work.</p>
+            <div class="contact-links">
+              <a href="https://github.com/bhaktabhanu780-gif" target="_blank" rel="noopener noreferrer">◉ GitHub</a>
+              <a href="https://www.linkedin.com/" target="_blank" rel="noopener noreferrer">in LinkedIn</a>
+            </div>
+          </div>
+          <div class="map-card">
+            <div class="map-heading"><span>📍</span><div><h3>Find my region</h3><p>Butwal, Nepal</p></div></div>
+            <iframe title="Map showing Butwal, Nepal" src="https://www.google.com/maps?q=Butwal%2C%20Nepal&output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe>
+          </div>
+        </aside>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <span>© <span id="year"></span> Paban Khadka. All rights reserved.</span>
+    <span>Dream <b>•</b> Code <b>•</b> Create</span>
+    <div><a href="https://github.com/bhaktabhanu780-gif">◉</a><a href="https://www.linkedin.com/">in</a><a href="https://www.youtube.com/">▶</a></div>
+  </footer>
+</body>
+</html>
