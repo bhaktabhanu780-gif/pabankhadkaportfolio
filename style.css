@@ -39,3 +39,82 @@
 
 /* Separate-page layout */
 .page-main{min-height:calc(100vh - 125px);padding-bottom:38px}.page-hero{min-height:calc(100vh - 125px);}.home-welcome{width:min(850px,90%);margin:28px auto;padding:28px;text-align:center;border:1px solid #244365;border-radius:18px;background:linear-gradient(110deg,#081a35,#06152c)}.home-welcome h2{font:700 28px var(--display);margin:0 0 8px}.home-welcome h2 span{color:var(--cyan)}.home-welcome p,.page-lead{color:#d0deef;text-align:center}.home-welcome .hero-actions{justify-content:center}.page-section{width:min(1120px,94%);margin:42px auto}.page-about{margin-top:24px;grid-template-columns:240px 1.5fr 1fr}.page-about>img{height:270px}.page-about .about-text p{font-size:15px}.page-skill-grid{grid-template-columns:repeat(3,1fr);margin-top:32px}.page-skill-grid article{height:150px}.page-skill-grid article small{font-size:11px;color:#aebfd6}.page-project-grid{grid-template-columns:1fr;gap:18px;margin-top:30px}.page-project-grid .project{grid-template-columns:35% 65%;min-height:180px}.page-project-grid .project-image{height:160px}.page-project-grid .project-info h3{font-size:17px}.page-project-grid .project-info p{font-size:13px}.page-project-grid .project-info a{font-size:11px}.contact-page-card{display:grid;grid-template-columns:1fr 1fr;gap:30px;align-items:center;margin:30px auto;padding:38px;border:1px solid #244365;border-radius:18px;background:linear-gradient(110deg,#081a35,#06152c)}.contact-page-card h2{font:700 28px var(--display)}.contact-page-card p{color:#d0deef;max-width:460px}.contact-page-card .contact-script{font-size:32px}@media(max-width:650px){.page-hero{min-height:0}.page-section{margin:25px auto}.page-about{grid-template-columns:105px 1fr}.page-about>img{height:145px}.page-skill-grid{grid-template-columns:repeat(2,1fr)}.page-project-grid .project{grid-template-columns:38% 62%}.page-project-grid .project-image{height:120px}.contact-page-card{grid-template-columns:1fr;padding:22px}.contact-page-card .contact-script{font-size:25px}}
+
+
+/* ===== Polished styling for the five separate portfolio pages ===== */
+:root{--page-glow:#087eff;--panel:#081a34;--line:#24466d}
+html{scroll-behavior:smooth}
+body{background:radial-gradient(ellipse at 78% 8%,#07336a55 0,transparent 34%),radial-gradient(ellipse at 10% 55%,#062b4d44 0,transparent 38%),#020d20;color:#f4f8ff}
+.header{position:sticky;top:0;z-index:30;backdrop-filter:blur(16px);background:#020d20ed;border-bottom:1px solid #1d3b5d;box-shadow:0 8px 25px #0003}
+.brand{font-family:var(--display);font-weight:800;letter-spacing:.2px}
+.brand-mark{display:inline-grid;place-items:center;color:#03152b;background:linear-gradient(140deg,#10d7ff,#176dff);font:italic 800 28px var(--display);width:34px;height:34px;border-radius:10px 4px 10px 4px;box-shadow:0 0 18px #079dff55}
+.nav a{position:relative;transition:color .2s ease,transform .2s ease}
+.nav a:hover,.nav a.active{color:#21d2ff}
+.nav a.active:after{content:"";position:absolute;left:12%;right:12%;bottom:0;height:3px;border-radius:5px;background:linear-gradient(90deg,#12d5f7,#176dff);box-shadow:0 0 12px #00bfff88}
+.hire{border:1px solid #0caee8;border-radius:25px;padding:9px 19px;transition:.2s ease}
+.hire:hover,.outline-btn:hover,.contact-links a:hover{background:#0b3158;border-color:#19d4ff;transform:translateY(-2px)}
+.page-main{position:relative;overflow:hidden}
+.page-main:before{content:"";position:absolute;pointer-events:none;top:80px;right:-190px;width:420px;height:420px;border:1px solid #0b7fca22;border-radius:50%;box-shadow:0 0 0 35px #0b7fca0c,0 0 0 75px #0b7fca08}
+.page-section{position:relative;z-index:1;margin-top:48px;margin-bottom:65px}
+.section-title{margin-bottom:22px}
+.section-title h2{font-size:clamp(26px,3vw,34px);letter-spacing:-.8px}
+.section-title i{opacity:.8}
+.page-lead{font-size:15px;line-height:1.7;margin:0 auto 28px;max-width:650px}
+.page-about{padding:22px;gap:30px;border-radius:20px;background:linear-gradient(125deg,#0b203d,#06152b 70%);box-shadow:0 18px 45px #0005,inset 0 1px #ffffff0b}
+.page-about>img{height:290px;object-position:center 22%;box-shadow:0 0 0 5px #0abcf522,0 12px 30px #0005}
+.page-about .about-text h2{font-size:30px}
+.page-about .about-text p{font-size:15px;line-height:1.8;color:#cbd9ea}
+.page-about .facts{border-color:#087db9}
+.page-about .facts>div{font-size:14px}
+.page-about .fact-icon{font-size:27px;text-shadow:0 0 15px #08bfff66}
+.page-skill-grid{gap:18px}
+.page-skill-grid article{position:relative;overflow:hidden;height:168px;border:1px solid #294d75;border-radius:17px;background:linear-gradient(145deg,#102544,#07172e);box-shadow:0 12px 26px #0003;transition:transform .22s,border-color .22s,box-shadow .22s}
+.page-skill-grid article:before{content:"";position:absolute;inset:0;background:radial-gradient(circle at 50% 0,#087eff22,transparent 68%);pointer-events:none}
+.page-skill-grid article:hover{transform:translateY(-6px);border-color:#13bdf2;box-shadow:0 15px 32px #008cff24}
+.page-skill-grid article>b{font-size:40px;z-index:1}
+.page-skill-grid article span{font-size:14px;z-index:1}
+.page-skill-grid article small{z-index:1}
+.page-project-grid{gap:20px}
+.page-project-grid .project{min-height:195px;padding:11px;gap:15px;border-radius:17px;background:linear-gradient(125deg,#102442,#07162d);box-shadow:0 14px 30px #0004;transition:transform .22s,border-color .22s,box-shadow .22s}
+.page-project-grid .project:hover{transform:translateY(-5px);border-color:#12bde9;box-shadow:0 18px 36px #007dcb25}
+.page-project-grid .project-image{height:168px;border:1px solid #ffffff20;border-radius:12px}
+.page-project-grid .project-info{padding:12px 16px}
+.page-project-grid .project-info h3{font:700 19px var(--display);margin-bottom:9px}
+.page-project-grid .project-info p{font-size:13px;line-height:1.7;color:#c5d4e7;margin-bottom:15px}
+.page-project-grid .project-info a{float:none;display:inline-block;padding:8px 15px;border-radius:20px;font-size:11px;font-weight:700;transition:.2s}
+.page-project-grid .project-info a:hover{background:#0c426b;color:#fff}
+.contact-page-card{position:relative;overflow:hidden;min-height:310px;padding:42px;border-radius:22px;background:linear-gradient(120deg,#0b2444,#06152c 72%);box-shadow:0 18px 45px #0005}
+.contact-page-card:after{content:"";position:absolute;width:280px;height:280px;right:-90px;top:-120px;border:2px solid #0bbdf333;border-radius:50%;box-shadow:0 0 0 30px #0bbdf311,0 0 0 65px #0bbdf30a}
+.contact-page-card h2{font-size:32px;margin:0 0 12px}
+.contact-page-card p{font-size:15px;line-height:1.8}
+.contact-page-card .contact-links{margin-top:23px}
+.contact-page-card .contact-links a{padding:11px 17px;border-radius:25px;transition:.2s}
+.contact-page-card .contact-script{font-size:clamp(26px,4vw,39px);text-shadow:0 0 20px #0bbdf344;position:relative;z-index:1}
+.footer{position:relative;z-index:2;min-height:55px;background:#020b19;border-top:1px solid #1b3d62;font-size:11px}
+.footer a:hover{color:#12d4ff}
+.menu-toggle{cursor:pointer}
+@media(max-width:760px){
+ .header{padding:0 4%;gap:10px}.nav{gap:7px}.nav a{font-size:11px}
+ .page-section{margin-top:30px;margin-bottom:42px}
+ .page-about{grid-template-columns:150px 1fr;gap:18px;padding:16px}
+ .page-about>img{height:200px}
+ .page-about .facts{grid-column:1/-1;border-left:0;border-top:1px solid #087db9;padding:16px 0 0;grid-template-columns:1fr 1fr}
+ .page-skill-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+ .page-skill-grid article{height:145px}
+ .page-project-grid .project{grid-template-columns:38% 62%;min-height:160px;gap:7px}
+ .page-project-grid .project-image{height:135px}
+ .page-project-grid .project-info{padding:8px}
+ .page-project-grid .project-info h3{font-size:16px}
+ .contact-page-card{padding:26px;gap:18px}
+}
+@media(max-width:520px){
+ .page-about{grid-template-columns:1fr;text-align:left}
+ .page-about>img{width:100%;height:270px;object-position:center 20%}
+ .page-about .facts{grid-template-columns:1fr 1fr}
+ .page-project-grid .project{grid-template-columns:1fr}
+ .page-project-grid .project-image{height:180px}
+ .page-project-grid .project-info{padding:12px}
+ .contact-page-card{grid-template-columns:1fr}
+ .contact-page-card .contact-script{margin-top:15px}
+}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.page-skill-grid article,.page-project-grid .project{transition:none}}
