@@ -29,28 +29,25 @@
   <main class="page-main contact-main">
     <section class="page-section">
       <div class="section-title"><i></i><h2>Get <span>In Touch</span></h2><i></i></div>
-      <p class="page-lead">Have a project idea, a question, or want to connect? Send me a message.</p>
+      <p class="page-lead">Have a project idea, need help with a website, or want to connect? Send me a message.</p>
 
       <div class="contact-layout">
         <section class="contact-form-card" id="contact-form">
           <div class="contact-heading">
             <span class="contact-kicker">CONTACT FORM</span>
-            <h2>Send a <span>Message</span></h2>
-            <p>Fill in the details below and I'll get back to you.</p>
+            <h2>Let's Work <span>Together</span></h2>
+            <p>Tell me a little about yourself and the work you need.</p>
           </div>
-          <form class="contact-form" action="https://formsubmit.co/pabnakdk@gmail.com" method="POST">
-            <input type="hidden" name="_subject" value="New message from Paban's portfolio">
-            <input type="hidden" name="_template" value="table">
-            <input type="hidden" name="_captcha" value="true">
+          <form class="contact-form" action="actions/send-message.php" method="POST">
             <input type="text" name="_honey" class="contact-honey" tabindex="-1" autocomplete="off">
             <div class="form-row">
               <label>Your Name<input type="text" name="name" placeholder="Enter your name" autocomplete="name" required minlength="2"></label>
               <label>Your Email<input type="email" name="email" placeholder="you@example.com" autocomplete="email" required></label>
             </div>
-            <label>Subject<input type="text" name="subject" placeholder="What is this about?" required></label>
-            <label>Your Message<textarea name="message" rows="6" placeholder="Write your message here..." required minlength="10"></textarea></label>
+            <label>What work do you need?<input type="text" name="subject" placeholder="e.g. Website development, web design, or bug fixing" required minlength="2"></label>
+            <label>Your Message<textarea name="message" rows="6" placeholder="Describe what you need help with..." required minlength="10"></textarea></label>
             <button class="contact-submit" type="submit"><span>Send Message</span><b>➤</b></button>
-            <p class="form-note">Your message will be sent securely through the contact form service. The inbox owner must activate the form the first time.</p>
+            <p class="form-note">Your message will be saved securely in the portfolio contact inbox.</p>
           </form>
         </section>
 
